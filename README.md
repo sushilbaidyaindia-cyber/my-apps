@@ -15,6 +15,7 @@ Tap a link to download the latest version directly.
 | **Smart Reader** | Reads text from pictures and documents aloud | [Download](https://github.com/sushilbaidyaindia-cyber/smart-reader/releases/latest/download/Smart-Reader.apk) |
 | **Tuner and Metronome** | Pitch feedback and steady beats for Indian rhythms | [Download](https://github.com/sushilbaidyaindia-cyber/tuner-metronome/releases/latest/download/tuner-metronome.apk) |
 | **Swaralay** | Audio workshop: play, cut, mix and record sound | [Download](https://github.com/sushilbaidyaindia-cyber/swaralay/releases/latest/download/Swaralay.apk) |
+| **My Apps Library** | One app that installs and updates all of the above | [Download](https://github.com/sushilbaidyaindia-cyber/my-apps-library/releases/latest/download/My-Apps-Library.apk) |
 
 ## About these apps
 

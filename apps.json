@@ -1,0 +1,10 @@
+{
+  "apps": [
+    { "name": "AI Smart Tube", "description": "Videos, live television and radio, with downloads and playlists.", "repo": "sushilbaidyaindia-cyber/AI-Smart-Tube-", "apk": "AI-Smart-Tube.apk", "package": "com.aismarttube.app" },
+    { "name": "Bangla Panjika", "description": "Bengali almanac: date, tithi, nakshatra, festivals and important days.", "repo": "sushilbaidyaindia-cyber/bangla-panjika", "apk": "Bangla-Panjika.apk", "package": "com.sushilbaidyaindia.banglapanjika" },
+    { "name": "Smart Reader", "description": "Reads text from pictures and documents aloud.", "repo": "sushilbaidyaindia-cyber/smart-reader", "apk": "Smart-Reader.apk", "package": "com.sushilbaidyaindia.smartreader" },
+    { "name": "Tuner and Metronome", "description": "Pitch feedback and steady beats for practice.", "repo": "sushilbaidyaindia-cyber/tuner-metronome", "apk": "tuner-metronome.apk", "package": "com.sangeetsahayak.app" },
+    { "name": "Swaralay", "description": "Audio workshop: play, cut, mix and record sound.", "repo": "sushilbaidyaindia-cyber/swaralay", "apk": "Swaralay.apk", "package": "com.sushil.swaralay" },
+    { "name": "My Apps Library", "description": "This app. Install it again here to get its newest version.", "repo": "sushilbaidyaindia-cyber/my-apps-library", "apk": "My-Apps-Library.apk", "package": "com.sushilbaidyaindia.myappslibrary" }
+  ]
+}
